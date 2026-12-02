@@ -1,6 +1,6 @@
 function firstChar(text) {
   // your code here
-l
+
 	for(let i=0; i<text.length; i++){
 		if(text.charAt(i)!=" "){
 			return text.charAt(i);
